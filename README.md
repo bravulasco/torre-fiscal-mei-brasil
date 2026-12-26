@@ -14,4 +14,4 @@ python -m unittest discover -s tests -v
 ```
 
 ## Versão Web / API REST & Consultoria
-Solicite integração ou automação sob medida em hermesamoraa@gmail.com
+https://potentially-harold-starts-blessed.trycloudflare.com/
